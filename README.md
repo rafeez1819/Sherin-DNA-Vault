@@ -37,10 +37,7 @@ python dna_vault_pro.py
 ║           SHERIN DNA VAULT v2.0 (WINDOWS)            ║
 ║        AES-256 Encrypted Biological Storage          ║
 ╚══════════════════════════════════════════════════════╝
-🔑 Encryption Key Generated: b'T5SSl19YPn3VnRTAE5rA'...
-💾 Save this key: T5SSl19YPn3VnRTAE5rAvlMFoGseZT0w4H2Z18gMCNM=
 
-🔐 Original Secret: SHERIN-GENESIS-KEY-0xDEADBEEF2025-12-10
 📏 Length: 39 characters
 
 ════════════════════════════════════════════════════════════
@@ -106,14 +103,12 @@ DNA-WIN-f70afe2e_sequences.txt
 📅 Generated: 2025-12-10 15:31
 🆔 Cartridge ID: DNA-WIN-f70afe2e
 🔗 Merkle Root: 47ddd1d0317538169277043d9615e60e9c0629b6775b901bc637b472eeffaa56
-🔑 Encryption Key: T5SSl19YPn3VnRTAE5rAvlMFoGseZT0w4H2Z18gMCNM=
 
 🧬 DNA SEQUENCES (4 × 150 bases = 600 total):
 ══════════════════════════════════════════════════════
 # SHERIN DNA VAULT - Cartridge DNA-WIN-f70afe2e
 # Created: 2025-12-10T15:25:50.232186
 # Merkle Root: 47ddd1d0317538169277043d9615e60e9c0629b6775b901bc637b472eeffaa56
-# Encryption Key: T5SSl19YPn3VnRTAE5rAvlMFoGseZT0w4H2Z18gMCNM=
 
 >Oligo_1_DNA-WIN-f70afe2e
 CGCTCAACCAACCAACCAACCAACCAAGCTAACATTCCCGCGGCAGTCCTCGCGTACGCCCGTCATAGCTGGATACCTCGCCCGCAGACAATATGCCCCTCAACCGGAATCCCGGGCGCGCGGACGTTCGTGCTAAAGTCCAGTCGCGCC
@@ -143,7 +138,6 @@ AGATCGCTGACCAGCACAATCGCCCCCTCCCGATCCCCATACATCACCCTCGGCATAGATAGCACACAGCATCTCTCTCC
 # SHERIN DNA VAULT - Cartridge DNA-WIN-f70afe2e
 # Created: 2025-12-10T15:25:50.232186
 # Merkle Root: 47ddd1d0317538169277043d9615e60e9c0629b6775b901bc637b472eeffaa56
-# Encryption Key: T5SSl19YPn3VnRTAE5rAvlMFoGseZT0w4H2Z18gMCNM=
 
 >Oligo_1_DNA-WIN-f70afe2e
 CGCTCAACCAACCAACCAACCAACCAAGCTAACATTCCCGCGGCAGTCCTCGCGTACGCCCGTCATAGCTGGATACCTCGCCCGCAGACAATATGCCCCTCAACCGGAATCCCGGGCGCGCGGACGTTCGTGCTAAAGTCCAGTCGCGCC
@@ -985,3 +979,5 @@ sfs.store(
 
 
 **The DNA vault works. The ecosystem integration is the next frontier.** 💪🧠🧬
+
+> Keys are generated locally and must never be committed.
